@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/niroselva"><img src="https://img.shields.io/badge/LinkedIn-niroselva-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/services/page/b156b13492465737bb/"><img src="https://img.shields.io/badge/Hire_/_Request_Audit-LinkedIn_Services-057642?style=flat&logo=linkedin&logoColor=white" alt="Request Services"/></a>
   <a href="https://stackoverflow.com/users/6164611/nirojan-selvanathan"><img src="https://img.shields.io/badge/Stack_Overflow-11.3k+_Rep_·_7.7M+_Reached-F58025?style=flat&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
   <a href="https://www.researchgate.net/publication/335085292_Federated_Identity_Management_and_Interoperability_for_Heterogeneous_Cloud_Platform_Ecosystems"><img src="https://img.shields.io/badge/ACM_ARES_'19-Published_Cloud_Security_Research-181717?style=flat&logo=acm&logoColor=white" alt="ACM ARES 19"/></a>
   <a href="https://x.com/sshniro"><img src="https://img.shields.io/badge/X-@sshniro-000000?style=flat&logo=x&logoColor=white" alt="X"/></a>
@@ -37,7 +38,7 @@ I partner with select **founders, CTOs, and engineering teams** on high-impact r
 | 🧠 **Production AI Agents, MCP Servers, RAG & Eval Suites** | End-to-end implementation of stateful agents (Claude, OpenAI, Gemini, Bedrock, LangGraph, Cloudflare Workers), custom MCP integrations, hybrid retrieval, and CI regression eval harnesses |
 | 🚪 **Enterprise AI Gateways & Multi-Tenant Security** | Multi-LLM routing, token/cost guardrails, `OAuth2` / `OIDC` / `Keycloak` SSO, tenant isolation, and automated OWASP CI/CD security pipelines |
 
-📫 **Inquiries:** Message me on **[LinkedIn](https://www.linkedin.com/in/niroselva)** or email **`sshniro@gmail.com`** with your stack and bottleneck.
+📫 **Request a Proposal or Audit:** Submit a brief on **[LinkedIn Services](https://www.linkedin.com/services/page/b156b13492465737bb/)**, message me on **[LinkedIn](https://www.linkedin.com/in/niroselva)** (Open Profile — free messaging), or email **`sshniro@gmail.com`**.
 
 ---
 
